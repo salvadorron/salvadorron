@@ -37,5 +37,4 @@ Trabajo con flujos de desarrollo potenciados por IA enfocados en la **planificac
 
 ## Contacto
 
-* **LinkedIn:** [linkedin.com/in/sdjron](https://linkedin.com/in/sdjron)
 * **Correo:** [sdjron.dev@gmail.com](mailto:sdjron.dev@gmail.com)
