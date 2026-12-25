@@ -1,7 +1,7 @@
 # Hola, soy Salvador Ron Osío
 
 **Desarrollador FullStack & Mobile** | TypeScript • Node.js • React • Next.js • NestJS • Flutter  
-Venezuela (UTC-4) — Disponible para trabajo 100% remoto
+Venezuela (UTC-4)
 
 ---
 
