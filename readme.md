@@ -1,40 +1,41 @@
-# Software Engineer
+# Hola, soy Salvador Ron Osío
+
+**Desarrollador FullStack & Mobile** | TypeScript • Node.js • React • Next.js • NestJS • Flutter  
+Venezuela (UTC-4) — Disponible para trabajo 100% remoto
 
 ---
 
-## 🚀 Technical Skills
+## Sobre mí
 
-### Languages
-- **Backend:** Python, Java, Node.js
-- **Frontend:** JavaScript, HTML5, CSS3
-- **Mobile:** Kotlin, Java (Android), Dart, React Native
+Ingeniero en Informática con más de 3 años de experiencia diseñando y desplegando aplicaciones web y móviles en producción bajo principios de **Clean Code, SOLID y Domain-Driven Design (DDD)**.
 
-### Frameworks & Libraries
-- **Frontend:** React.js
-- **Backend:** Express.js, Koa.js
-- **Mobile:** Flutter, React Native
+Trabajo con flujos de desarrollo potenciados por IA enfocados en la **planificación arquitectónica, generación asistida y revisión rigurosa de código** para entregar software mantenible y escalable.
 
-### Databases & ORMs:
-- **SQL:** PostgreSQL, MySQL, SQLite
-- **ORM:** Sequelize, Prisma
-
-### DevOps & CI/CD
-- **Containerization:** Docker
-- **CI/CD:** GitHub Actions
+> **Nota sobre mis proyectos:** Gran parte de mi experiencia reciente (sistemas de identidad **IAM/SSO con RBAC y Redis**, plataformas de analítica en tiempo real con **WebSockets**, y aplicaciones móviles ***offline-first* en Flutter + SQLite**) fue desarrollada para entornos corporativos y permanece en **repositorios privados de organización**.
 
 ---
 
-## 🛠️ Methodologies & Best Practices
+## Proyectos públicos destacados
 
-- **Agile:** Scrum
-- **Domain-Driven Design (DDD)**
-- **Object-Oriented Programming (OOP):** Encapsulation, Inheritance, Polymorphism, Abstraction
-- **Functional Programming**
-- **Design Patterns:** Singleton, Factory, Observer
-- **Clean Code Principles**
+* **[gym-service](https://github.com/salvadorron/gym-service)** — Backend API en **NestJS, Prisma ORM y TypeScript** estructurado con arquitectura **Domain-Driven Design (DDD)** (`domain`, `application`, `infrastructure`). [Demo API](https://gym-service.vercel.app/)
+* **[gym-web](https://github.com/salvadorron/gym-web)** — Aplicación web en **Next.js (App Router), TypeScript, Tailwind CSS y shadcn/ui** conectada a `gym-service`. [Ver demo en vivo](https://gym-web-three-kappa.vercel.app/)
+* **[contability-app](https://github.com/salvadorron/contability-app)** — Aplicación móvil multiplataforma con **React Native (Expo), TypeScript y SQLite**.
+* **[numeraludica](https://github.com/salvadorron/numeraludica)** — Software educativo interactivo en **React, Vite y TypeScript** orientado al aprendizaje numérico para niños con trastorno del espectro autista (TEA).
 
 ---
 
-## 👨‍💻 About Me
+## Stack técnico
 
-I am a passionate software engineer with a robust foundation in web technologies, backend development, and mobile solutions. I excel at building clean, efficient, and scalable applications. My commitment to continuous learning and professional growth drives me to stay updated with the latest industry trends and best practices.
+* **Lenguajes:** TypeScript, JavaScript, Dart, SQL, Python, Java, Kotlin
+* **Frontend & Mobile:** Flutter, React, Next.js, Vite, React Native, Tailwind CSS, SQLite (*Offline-First*)
+* **Backend & Seguridad:** Node.js, NestJS, Koa.js, Express.js, REST APIs, WebSockets, JWT, Cookies HttpOnly, RBAC
+* **Bases de datos & ORMs:** PostgreSQL, Redis, MySQL, MongoDB, SQLite, Prisma ORM, Sequelize
+* **Arquitectura & DevOps:** Clean Code, SOLID, DDD, Patrones de Diseño, Docker, Git, GitHub Actions (CI/CD)
+* **Flujo moderno:** Desarrollo asistido por IA (planificación técnica, refactorización y revisión de código)
+
+---
+
+## Contacto
+
+* **LinkedIn:** [linkedin.com/in/sdjron](https://linkedin.com/in/sdjron)
+* **Correo:** [sdjron.dev@gmail.com](mailto:sdjron.dev@gmail.com)
